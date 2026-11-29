@@ -27,11 +27,9 @@ public:
             
 
         }
-        int j=0;
-        while(nums[j]!=end)
+        while(nums[count]!=end)
         {
             count++;
-            j++;
         }
         return count+1;
     }
